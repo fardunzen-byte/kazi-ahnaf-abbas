@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Image Gallery</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #061B49, #210B50);
+            color: white;
+        }
+        h1 {
+            text-align: center;
+            color: #00D9FF;
+        }
+        p {
+            text-align: center;
+            color: #C9D8FF;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #354B91;
+            transition: 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            border-color: #00D9FF;
+        }
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 480px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Image Gallery</h1>
+    <p>Explore Beautiful Images</p>
+    <div class="gallery">
+        <img src="https://picsum.photos/400/300?random=1">
+        <img src="https://picsum.photos/400/300?random=2">
+        <img src="https://picsum.photos/400/300?random=3">
+        <img src="https://picsum.photos/400/300?random=4">
+        <img src="https://picsum.photos/400/300?random=5">
+        <img src="https://picsum.photos/400/300?random=6">
+    </div>
+</body>
+</html>
