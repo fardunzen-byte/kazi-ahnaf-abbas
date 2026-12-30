@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox and CSS Grid Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #10172A;
+            color: white;
+        }
+        /* Header using Flexbox */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: #172554;
+        }
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38BDF8;
+        }
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        nav a:hover {
+            color: #38BDF8;
+        }
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #1E3A8A, #581C87);
+        }
+        .hero h1 {
+            font-size: 36px;
+            color: #38BDF8;
+        }
+        .hero p {
+            font-size: 18px;
+            color: #D1D5DB;
+        }
+        .hero button {
+            padding: 12px 25px;
+            background: #06B6D4;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        /* Cards using CSS Grid */
+        .container {
+            padding: 40px;
+        }
+        .container h2 {
+            text-align: center;
+            color: #38BDF8;
+            margin-bottom: 30px;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+        .card {
+            background: #1E293B;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #38BDF8;
+        }
+        .card h3 {
+            color: #38BDF8;
+        }
+        .card p {
+            color: #CBD5E1;
+            line-height: 1.6;
+        }
+        /* Footer using Flexbox */
+        footer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: #172554;
+            color: #CBD5E1;
+        }
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+        @media (max-width: 480px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .hero h1 {
+                font-size: 26px;
+            }
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">MyWebsite</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Welcome to My Website</h1>
+        <p>
+            Learn and Explore Modern Web Design
+            Using Flexbox and CSS Grid.
+        </p>
+        <button>Explore More</button>
+    </section>
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>
+                    Create attractive and modern
+                    website designs.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>
+                    Develop responsive and
+                    user-friendly websites.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Graphic Design</h3>
+                <p>
+                    Design creative graphics
+                    for different purposes.
+                </p>
+            </div>
+
+        </div>
+    </div>
+    <footer>
+        <p>© 2026 MyWebsite. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
