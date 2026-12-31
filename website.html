@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kazi Ahnaf | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ font-family:Arial,sans-serif;
+ background:#080b1c;color:white;
+ height:100vh;overflow:hidden;
+}
+nav{
+ height:65px;padding:0 8%;
+ display:flex;align-items:center;
+ justify-content:space-between;
+ background:#10152b;
+ border-bottom:1px solid #29264d;
+}
+.logo{font-size:25px;color:#a855f7;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:30px;font-size:14px}
+nav a:hover{color:#a855f7}
+main{
+ height:calc(100vh - 105px);
+ padding:20px 7%;
+ display:grid;
+ grid-template-columns:1.1fr .9fr;
+ grid-template-rows:1.2fr .8fr;
+ gap:16px;
+}
+.hero{
+ grid-column:1/3;
+ display:flex;align-items:center;
+ justify-content:space-between;
+ padding:25px 55px;
+ border-radius:16px;
+ background:linear-gradient(110deg,#171638,#351078,#142d65);
+}
+.hero h1{font-size:55px;color:#b66aff;margin:8px 0}
+.hero h2{font-size:22px}
+.hero p{color:#ddd;margin-top:12px}
+.tag{color:#c084fc;font-weight:bold}
+.profile{
+ width:175px;height:175px;border-radius:50%;
+ background:linear-gradient(135deg,#a855f7,#2563eb);
+ display:flex;align-items:center;justify-content:center;
+ font-size:85px;border:6px solid #ffffff25;
+}
+.card{
+ background:#11162c;border:1px solid #302451;
+ border-radius:14px;padding:20px 25px;
+}
+.card h2{color:#b66aff;margin-bottom:13px;font-size:21px}
+.card p{font-size:14px;line-height:1.6;color:#ddd}
+.skills{display:flex;flex-wrap:wrap;gap:9px}
+.skills span{
+ background:#282044;border:1px solid #7044a8;
+ padding:9px 15px;border-radius:18px;font-size:13px;
+}
+.info{margin-top:12px;font-size:13px;color:#ddd;line-height:1.8}
+footer{
+ height:40px;text-align:center;padding:12px;
+ background:#10152b;color:#aaa;font-size:12px;
+}
+@media(max-width:650px){
+ body{height:auto;overflow:auto}
+ nav{padding:12px 5%;height:auto}
+ nav a{margin-left:8px;font-size:11px}
+ main{height:auto;display:flex;flex-direction:column;padding:15px}
+ .hero{padding:25px;gap:15px}
+ .hero h1{font-size:35px}
+ .profile{width:95px;height:95px;font-size:45px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">KAZI AHNAF</div>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+<div>
+<p class="tag">WELCOME TO MY PORTFOLIO</p>
+<h2>Hello, I'm</h2>
+<h1>KAZI AHNAF</h1>
+<h2>Student & Web Design Learner</h2>
+<p>Creative Mind | Future Developer | Tech Enthusiast</p>
+</div>
+<div class="profile">👨‍💻</div>
+</section>
+
+<section class="card" id="about">
+<h2>About Me</h2>
+<p>Hello! I'm Kazi Ahnaf, a passionate student interested in
+web design, programming and modern technology.
+I enjoy learning new skills and creating creative projects.</p>
+<div class="info">
+<b>Profession:</b> Student<br>
+<b>Interest:</b> Web Development<br>
+<b>Goal:</b> Become a Skilled Developer
+</div>
+</section>
+
+<section class="card" id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<span>HTML</span><span>CSS</span>
+<span>Java</span><span>Python</span>
+<span>Web Design</span><span>Problem Solving</span>
+</div>
+<div class="info" id="contact">
+<h2>Contact Me</h2>
+<p>Let's connect and create something amazing!</p>
+<p>Email: Your Email Address</p>
+</div>
+</section>
+</main>
+
+<footer>© 2026 KAZI AHNAF | All Rights Reserved</footer>
+</body>
+</html>
